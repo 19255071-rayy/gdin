@@ -1,0 +1,57 @@
+STATUS FOTO HP (folder images/, format PNG, huruf kecil)
+Aturan nama: <nama-hp>-<nama-warna>.png
+Warna yang belum ada fotonya otomatis tampil sebagai ilustrasi ponsel berwarna.
+Cukup tambahkan file dengan nama di bawah ini untuk melengkapinya.
+
+Galaxy S25 Ultra
+  [ADA  ] galaxy-s25-ultra-titanium-silverblue.png
+  [ADA  ] galaxy-s25-ultra-titanium-black.png
+  [ADA  ] galaxy-s25-ultra-titanium-gray.png
+
+Galaxy A56 5G
+  [ADA  ] galaxy-a56-5g-awesome-graphite.png
+  [ADA  ] galaxy-a56-5g-awesome-olive.png
+  [ADA  ] galaxy-a56-5g-awesome-lightgray.png
+
+Galaxy Z Flip6
+  [ADA  ] galaxy-z-flip6-mint.png
+  [ADA  ] galaxy-z-flip6-silver-shadow.png
+  [ADA  ] galaxy-z-flip6-yellow.png
+
+Xiaomi 15
+  [ADA  ] xiaomi-15-hitam.png
+  [BELUM] xiaomi-15-putih.png
+  [BELUM] xiaomi-15-hijau.png
+
+Redmi Note 14 Pro+ 5G
+  [ADA  ] redmi-note-14-pro-5g-midnight-black.png
+  [BELUM] redmi-note-14-pro-5g-coral-purple.png
+  [BELUM] redmi-note-14-pro-5g-aurora-green.png
+
+Redmi 14C
+  [ADA  ] redmi-14c-midnight-black.png
+  [BELUM] redmi-14c-sage-green.png
+  [BELUM] redmi-14c-dreamy-purple.png
+
+iPhone 16 Pro Max
+  [ADA  ] iphone-16-pro-max-desert-titanium.png
+  [ADA  ] iphone-16-pro-max-natural-titanium.png
+  [ADA  ] iphone-16-pro-max-black-titanium.png
+  [ADA  ] iphone-16-pro-max-white-titanium.png
+
+iPhone 16
+  [ADA  ] iphone-16-ultramarine.png
+  [ADA  ] iphone-16-teal.png
+  [ADA  ] iphone-16-pink.png
+  [ADA  ] iphone-16-black.png
+
+iPhone 16e
+  [ADA  ] iphone-16e-black.png
+  [ADA  ] iphone-16e-white.png
+
+Find X8
+  [ADA  ] find-x8-space-black.png
+  [BELUM] find-x8-star-grey.png
+  [BELUM] find-x8-sunset-blue.png
+
+Total: 23 ada, 8 belum.
